@@ -1,0 +1,11 @@
+job_id,backend,qubits,shots,gamma,signature,qslice_category,severity,confidence,coherence,entanglement,phi,timestamp
+cpdxvz7a2b,ibm_osaka,127,1000,0.621,thermal_oscillation_0x3F4A,Side-Channel Attack,HIGH,0.87,0.512,0.445,0.156,2025-11-15T14:32:11Z
+cpdy2k9c4d,ibm_kyoto,127,1000,0.357,phase_drift_0x7C21,HNDL Precursor,MEDIUM,0.82,0.687,0.591,0.412,2025-11-15T15:18:45Z
+cpdz4m2e6f,ibm_brisbane,127,1000,0.782,entanglement_collapse_0xA89F,Quantum Backdoor,HIGH,0.91,0.423,0.356,0.089,2025-11-15T16:05:23Z
+cpe01n7g8h,ibm_torino,133,1000,0.543,crosstalk_burst_0x2E14,Fault Injection,MEDIUM,0.85,0.598,0.512,0.287,2025-11-15T16:52:09Z
+cpe12p8i9j,ibm_kyoto,127,1000,0.412,thermal_oscillation_0x7C21,Side-Channel Attack,MEDIUM,0.79,0.645,0.567,0.345,2025-11-15T17:39:56Z
+cpe23r9k1l,ibm_osaka,127,1000,0.289,phase_drift_0x3F4A,HNDL Precursor,LOW,0.74,0.723,0.678,0.521,2025-11-15T18:27:33Z
+cpe34s1m2n,ibm_brisbane,127,1000,0.856,entanglement_collapse_0x8B4C,Quantum Backdoor,HIGH,0.93,0.389,0.312,0.067,2025-11-15T19:14:12Z
+cpe45t2n3p,ibm_torino,133,1000,0.671,crosstalk_burst_0x9D5E,Fault Injection,HIGH,0.88,0.467,0.401,0.134,2025-11-15T20:01:48Z
+cpe56u3p4q,ibm_kyoto,127,1000,0.198,normal,Normal Operation,LOW,0.92,0.812,0.745,0.634,2025-11-15T20:49:25Z
+cpe67v4q5r,ibm_osaka,127,1000,0.534,thermal_oscillation_0x3F4A,Side-Channel Attack,MEDIUM,0.83,0.601,0.534,0.298,2025-11-15T21:37:01Z
